@@ -1,0 +1,39 @@
+/* =====================================
+   PROJECT LINK
+===================================== */
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 0;
+    padding: 0;
+
+    background: none;
+    border: none;
+    color: #29252D;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.project-link span {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.project-link:hover {
+    color: #E58B85;
+    gap: 15px;
+}
+
+.project-link:hover span {
+    transform: translateX(5px);
+}
