@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karina Oyama</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Component CSS -->
+    <link rel="stylesheet" href="src/components/navbar/navbar.css">
+    <link rel="stylesheet" href="src/components/neural_network/neural_network.css">
+    <link rel="stylesheet" href="src/components/projects/projects.css">
+    <link rel="stylesheet" href="src/components/footer/footer.css">
+
+    <!-- Main JavaScript -->
+    <script type="module" src="src/main.js"></script>
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <!-- NAVIGATION (Must be outside .experience) -->
+    <div id="navbar-container"></div>
+
+    <!-- HERO SECTION -->
+    <section class="experience" id="home">
+        <canvas id="network"></canvas>
+        <div class="hero-content">
+            <h1>Karina Oyama</h1>
+            <p class="subtitle">Designing for Human Perception</p>
+        </div>
+    </section>
+
+
+        <!-- MY APPROACH -->
+        <section class="approach" id="about">
+
+            <div class="approach-container">
+
+                <!-- Section heading -->
+                <div class="approach-heading">
+                    <h2>My Approach</h2>
+                    <div class="approach-line"></div>
+                </div>
+
+                <!-- Introduction -->
+                <div class="approach-intro">
+
+                    <h3>A Human Center<br>Perspective</h3>
+
+                    <div class="intro-divider"></div>
+
+                    <p>
+                        Through the lens of Cognitive Science and design,
+                        I explore how people perceive, decide, and feel—
+                        and turn those insights into intuitive, inclusive,
+                        and meaningful experiences.
+                    </p>
+
+                </div>
+
+
+                <!-- Design principles -->
+                <div class="principles">
+
+                    <!-- Perception -->
+                    <article class="principle-card">
+
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M5 32C12 19 21 12 32 12C43 12 52 19 59 32C52 45 43 52 32 52C21 52 12 45 5 32Z"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linejoin="round"/>
+                            <circle cx="32" cy="32" r="10"
+                                stroke="currentColor" stroke-width="3"/>
+                        </svg>
+
+                        <h4>Perception</h4>
+                        <p>How do people interpret information?</p>
+
+                    </article>
+
+
+                    <!-- Behavior -->
+                    <article class="principle-card">
+
+                        <svg viewBox="0 0 64 64" fill="none">
+    <path d="M24 31V15C24 12.8 25.8 11 28 11C30.2 11 32 12.8 32 15V29V23C32 20.8 33.8 19 36 19C38.2 19 40 20.8 40 23V30V26C40 23.8 41.8 22 44 22C46.2 22 48 23.8 48 26V34V31C48 28.8 49.8 27 52 27C54.2 27 56 28.8 56 31V43C56 54 49 59 39 59H34C27 59 23 55 19 50L10 39C8.5 37 9 34 11 33C13 31.5 15 33 17 35L24 42V31Z"
+        stroke="currentColor"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+</svg>
+
+                        <h4>Behavior</h4>
+                        <p>How do people interact and navigate the system?</p>
+
+                    </article>
+
+
+                    <!-- Emotion -->
+                    <article class="principle-card">
+
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M32 54L9 32C-2 19 15 3 28 15L32 19L36 15C49 3 66 19 55 32L32 54Z"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linejoin="round"/>
+                        </svg>
+
+                        <h4>Emotion</h4>
+                        <p>How does an experience make people feel?</p>
+
+                    </article>
+
+
+                    <!-- Inclusion -->
+                    <article class="principle-card">
+
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="12" r="7"
+                                stroke="currentColor" stroke-width="3"/>
+                            <circle cx="12" cy="25" r="5"
+                                stroke="currentColor" stroke-width="3"/>
+                            <circle cx="52" cy="25" r="5"
+                                stroke="currentColor" stroke-width="3"/>
+                            <path d="M20 49V40C20 32 25 27 32 27C39 27 44 32 44 40V49H20Z"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linejoin="round"/>
+                            <path d="M3 49V40C3 34 6 31 12 31C15 31 17 32 19 34M61 49V40C61 34 58 31 52 31C49 31 47 32 45 34"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round"/>
+                        </svg>
+
+                        <h4>Inclusion</h4>
+                        <p>How do different people experience and access design?</p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        
+        <!-- SELECTED WORKS -->
+        <section class="works" id="works">
+
+            <div class="works-container">
+
+                <div class="works-heading">
+                    <h2>Selected Works</h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div id="projects-container"></div>
+            
+                <div class="works-footer">
+                    <button id="viewAllBtn" class="view-all-btn">
+                        View All Projects
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+       
+    </main>
+
+    <!-- FOOTER -->
+    <div id="footer-container"></div>
+
+    <script type="module" src="src/main.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

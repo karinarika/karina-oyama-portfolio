@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TritonTune — Karina Oyama</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="src/components/navbar/navbar.css" />
+    <link rel="stylesheet" href="src/components/footer/footer.css" />
+    <link rel="stylesheet" href="src/components/case_study/tritontune.css" />
+</head>
+<body>
+    <!-- Navigation -->
+    <div id="navbar-container"></div>
+        <a href="index.html" class="nav-logo">KO</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="works.html" class="active">Works</a>
+            <a href="about.html">About</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+    </nav>
+
+    <main class="case-study">
+        <!-- Hero Section -->
+        <section class="case-hero">
+            <div class="case-hero-info">
+                <span class="case-category">01 / Product Design</span>
+                <h1 class="case-title">TritonTune</h1>
+
+                <div class="case-meta-list">
+                    <div class="case-meta-item">
+                        <span class="meta-label">Role:</span>
+                        <span class="meta-value">UX Researcher, Designer</span>
+                    </div>
+                    <div class="case-meta-item">
+                        <span class="meta-label">Duration:</span>
+                        <span class="meta-value">10 Weeks</span>
+                    </div>
+                    <div class="case-meta-item">
+                        <span class="meta-label">Tools:</span>
+                        <span class="meta-value">Figma</span>
+                    </div>
+                    <div class="case-meta-item">
+                        <span class="meta-label">Team:</span>
+                        <span class="meta-value">Individual</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="cs-hero-right">
+                <div class="cs-hero-mockup">
+                    <!-- Replace src with your NWF hero mockup image -->
+                            <img src="imgs/assets/tritontune-hero.png" alt="TritonTune Mobile App"
+                                onerror="this.style.display='none'">
+                </div>
+            </div>
+        </section>
+
+        <!-- Context -->
+        <section class="case-section">
+            <div class="case-section-label">
+                <h2>Context</h2>
+            </div>
+            <div class="case-section-content">
+                <p>
+                    TritonTune is a mobile app concept designed to help UCSD students discover,
+                    evaluate, and reserve music practice rooms. The goal is to replace this
+                    inefficient process with a centralized reservation experience.
+                </p>
+            </div>
+        </section>
+
+        <!-- Problem -->
+        <section class="case-section">
+            <div class="case-section-label">
+                <h2>Problem</h2>
+            </div>
+            <div class="case-section-content">
+                <div class="challenge-callout">
+                    <p>
+                        <strong>⚡ The Challenge:</strong><br />
+                        How can we simplify the practice room reservation process and make
+                        room availability easier to understand, helping students find the right
+                        space and book it with confidence?
+                    </p>
+                </div>
+
+                <p>
+                    At Conrad Prebys Music Center, students often had to walk around the
+                    building, look through room windows, and check multiple spaces to see
+                    whether they were occupied. This made finding and securing a suitable
+                    practice room unnecessarily time-consuming and inconvenient.
+                </p>
+            </div>
+        </section>
+
+        <!-- Design Process -->
+        <section class="case-section">
+            <div class="case-section-label">
+                <h2>Design Process</h2>
+            </div>
+            <div class="case-section-content">
+                <p>
+                    I approached TritonTune by first understanding how students currently found and
+                    used practice rooms at UCSD. Rather than jumping straight into designing an app,
+                    I wanted to identify the actual frustrations students experienced and translate
+                    them into design opportunities.
+                </p>
+                <p class="insights-intro">The responses revealed three key insights:</p>
+
+                <div class="insight-block">
+                    <h3>01. Lack of Visibility</h3>
+                    <p>
+                        Students had no centralized way to check which practice rooms were
+                        occupied or available, forcing them to physically visit each room.
+                    </p>
+                </div>
+
+                <div class="insight-block">
+                    <h3>02. Trial-and-Error Room Discovery</h3>
+                    <p>
+                        Students had to walk through the building and look through room
+                        windows to find an appropriate space, making the process time-consuming
+                        and inconvenient.
+                    </p>
+                </div>
+
+                <div class="insight-block">
+                    <h3>03. Uncertainty About Room Suitability</h3>
+                    <p>
+                        Finding an empty room did not necessarily mean it met students’
+                        needs. Students also needed to consider available equipment, such as
+                        pianos and music stands, before choosing a room.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Design Features -->
+        <section class="case-section feature-section">
+            <div class="case-section-label">
+                <span class="feature-kicker">Design</span>
+                <h2>Interactive Map</h2>
+            </div>
+            <div class="case-section-content">
+                <p>
+                    I designed an interactive map to help students visually explore the practice
+                    room locations within Conrad Prebys Music Center. Instead of walking
+                    through the building to find a room, students can use the map to understand
+                    the layout and identify spaces they may want to use.
+                </p>
+            </div>
+        </section>
+
+        <section class="case-section feature-section">
+            <div class="case-section-label">
+                <span class="feature-kicker">Design</span>
+                <h2>Room Availability</h2>
+            </div>
+            <div class="case-section-content">
+                <p>
+                    I incorporated room availability information so students can check which
+                    practice spaces are available before physically visiting. This addresses
+                    the uncertainty of finding an empty room and reduces the need to check
+                    multiple rooms in person.
+                </p>
+            </div>
+        </section>
+
+        <section class="case-section feature-section">
+            <div class="case-section-label">
+                <span class="feature-kicker">Design</span>
+                <h2>Room Reservation</h2>
+            </div>
+            <div class="case-section-content">
+                <p>
+                    I designed a reservation flow that allows students to select a practice room
+                    and proceed with booking directly through the app. The goal was to replace
+                    the informal process of searching for an empty room with a more organized
+                    and convenient experience.
+                </p>
+            </div>
+        </section>
+   </main>
+
+    <div id="footer-container"></div>
+
+    <script type="module" src="src/main.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,299 @@
+/* =====================================
+   CASE STUDY PAGE BASE
+===================================== */
+
+body.case-study-page {
+    background-color: var(--soft-ivory);
+    color: var(--deep-plum);
+}
+
+.case-study-main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 135px var(--page-padding) 100px;
+    box-sizing: border-box;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.cs-hero {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 6%;
+    align-items: stretch;
+    margin-bottom: 110px;
+}
+
+.cs-category {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--coral-pink);
+    margin: 0 0 14px;
+}
+
+.cs-hero-left h1 {
+    font-size: clamp(32px, 3.2vw, 46px);
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.8px;
+    color: var(--deep-plum);
+    margin: 0 0 36px;
+}
+
+.cs-meta-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.cs-meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(41, 37, 45, 0.14);
+}
+
+.cs-meta-item:last-child {
+    border-bottom: none;
+}
+
+.cs-meta-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--deep-plum);
+}
+
+.cs-meta-value {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.cs-hero-mockup {
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    background-color: #6B6B6B;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cs-hero-mockup img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+/* =====================================
+   TWO-COLUMN CONTENT ROWS
+===================================== */
+
+.cs-row {
+    display: grid;
+    grid-template-columns: 0.42fr 1fr;
+    gap: 6%;
+    align-items: start;
+    margin-bottom: 95px;
+}
+
+.cs-label-col {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.cs-eyebrow {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.cs-label-col h2 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--deep-plum);
+    margin: 0;
+}
+
+.cs-content-col {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 660px;
+}
+
+.cs-content-col p {
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--deep-plum);
+    margin: 0;
+}
+
+/* =====================================
+   CHALLENGE CALLOUT BOX
+===================================== */
+
+.cs-challenge-callout {
+    background-color: var(--mist-lavender);
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin-bottom: 6px;
+}
+
+.cs-challenge-callout .callout-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--deep-plum);
+    margin: 0 0 6px;
+}
+
+.cs-challenge-callout .callout-body {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--deep-plum);
+    margin: 0;
+}
+
+/* =====================================
+   DESIGN PROCESS INSIGHTS & QUOTES
+===================================== */
+
+.cs-insights {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin: 10px 0 18px;
+}
+
+.cs-insight-item h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--deep-plum);
+    margin: 0 0 6px;
+}
+
+.cs-insight-item blockquote {
+    margin: 10px 0 0;
+    padding-left: 14px;
+    border-left: 2px solid var(--muted-mauve);
+    font-style: italic;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+}
+
+.cs-insight-item blockquote span {
+    display: block;
+    font-style: normal;
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+.cs-stat {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.cs-stat-number {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    color: var(--text-secondary);
+}
+
+.cs-stat-caption {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+/* =====================================
+   SHOWCASE VISUAL CARDS
+===================================== */
+
+.cs-showcase-card {
+    width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 20px;
+    box-sizing: border-box;
+    box-shadow: 0 6px 24px rgba(41, 37, 45, 0.05);
+    margin-top: 8px;
+}
+
+.cs-showcase-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+/* =====================================
+   NEXT PROJECT LINK
+===================================== */
+
+.cs-next-project {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 40px;
+    padding-top: 20px;
+}
+
+.cs-next-link {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-decoration: none;
+    color: var(--deep-plum);
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.cs-next-label {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+}
+
+.cs-next-title {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.cs-next-link:hover {
+    color: var(--coral-pink);
+    transform: translateX(4px);
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 850px) {
+    .cs-hero {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        margin-bottom: 75px;
+    }
+
+    .cs-row {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-bottom: 65px;
+    }
+}
+
+@media (max-width: 600px) {
+    .case-study-main {
+        padding: 110px 1.75rem 75px;
+    }
+}
+

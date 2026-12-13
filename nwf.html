@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redesigning National Wildlife Federation — Karina Oyama</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Component CSS -->
+    <link rel="stylesheet" href="src/components/navbar/navbar.css">
+    <link rel="stylesheet" href="src/components/case_study/case_study.css">
+    <link rel="stylesheet" href="src/components/footer/footer.css">
+
+    <!-- Main JavaScript -->
+    <script type="module" src="src/main.js"></script>
+</head>
+
+<body class="case-study-page">
+
+    <!-- NAVIGATION -->
+    <div id="navbar-container"></div>
+
+    <main class="case-study-main">
+
+        <!-- HERO HEADER -->
+        <section class="cs-hero">
+            <div class="cs-hero-left">
+                <p class="cs-category">01 / Website Redesign</p>
+                <h1>Redesigning National<br>Wildlife Federation</h1>
+
+                <div class="cs-meta-list">
+                    <div class="cs-meta-item">
+                        <span class="cs-meta-label">Role:</span>
+                        <span class="cs-meta-value">UX Researcher</span>
+                    </div>
+                    <div class="cs-meta-item">
+                        <span class="cs-meta-label">Duration:</span>
+                        <span class="cs-meta-value">10 Weeks</span>
+                    </div>
+                    <div class="cs-meta-item">
+                        <span class="cs-meta-label">Tools:</span>
+                        <span class="cs-meta-value">Figma</span>
+                    </div>
+                    <div class="cs-meta-item">
+                        <span class="cs-meta-label">Team:</span>
+                        <span class="cs-meta-value">Group of 6</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cs-hero-right">
+                <div class="cs-hero-mockup">
+                    <!-- Replace src with your NWF hero mockup image -->
+                    <img src="imgs/assets/nwf-mockup.png" alt="National Wildlife Federation Redesign Mockup"
+                         onerror="this.style.display='none'">
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTEXT -->
+        <section class="cs-row">
+            <div class="cs-label-col">
+                <h2>Context</h2>
+            </div>
+            <div class="cs-content-col">
+                <p>
+                    The National Wildlife Federation (NWF) is a nonprofit dedicated to protecting
+                    wildlife and natural habitats. Through World Studios at UC San Diego, our team
+                    partnered with NWF to make its educational content more engaging,
+                    accessible, and actionable.
+                </p>
+            </div>
+        </section>
+
+        <!-- PROBLEM -->
+        <section class="cs-row">
+            <div class="cs-label-col">
+                <h2>Problem</h2>
+            </div>
+            <div class="cs-content-col">
+                <div class="cs-challenge-callout">
+                    <p class="callout-title">⚡ The Challenge:</p>
+                    <p class="callout-body">
+                        How can we simplify the navigation and make donation information more
+                        transparent so users can give with confidence?
+                    </p>
+                </div>
+
+                <p>
+                    NWF's website created friction in two key areas: users struggled to navigate
+                    its overly complex navigation structure, while the donation page lacked clear
+                    information about how contributions were allocated and the impact they
+                    made. This made it harder for users to find information and donate with
+                    confidence.
+                </p>
+            </div>
+        </section>
+
+        <!-- DESIGN PROCESS -->
+        <section class="cs-row">
+            <div class="cs-label-col">
+                <h2>Design Process</h2>
+            </div>
+            <div class="cs-content-col">
+                <p>
+                    Our first step was to understand how visitors interacted with NWF's existing
+                    website. We distributed a survey to explore users' understanding of the
+                    organization's mission, navigation experience, and motivations for donating or
+                    volunteering.
+                </p>
+                <p>The responses revealed three key insights:</p>
+
+                <div class="cs-insights">
+                    <div class="cs-insight-item">
+                        <h3>01. Information Overload</h3>
+                        <p>
+                            Users found the homepage crowded with too much text, banners, and
+                            competing content, making important information harder to identify.
+                        </p>
+                        <blockquote>
+                            “There's just so much stuff, it doesn't feel worth reading.”
+                            <span>— Survey respondent, age 24</span>
+                        </blockquote>
+                    </div>
+
+                    <div class="cs-insight-item">
+                        <h3>02. Unclear Donation Impact</h3>
+                        <p>
+                            Users wanted to understand how their contributions would be used
+                            before deciding to donate.
+                        </p>
+                        <blockquote>
+                            “I'm unlikely to donate if I don't know where my money is going.”
+                            <span>— Survey respondent, age 19</span>
+                        </blockquote>
+                    </div>
+
+                    <div class="cs-insight-item">
+                        <h3>03. Need for Clearer Engagement Options</h3>
+                        <p>
+                            Many respondents preferred volunteering, suggesting an opportunity
+                            to make different ways of supporting NWF easier to discover.
+                        </p>
+                        <div class="cs-stat">
+                            <span class="cs-stat-number">11 / 18</span>
+                            <span class="cs-stat-caption">Respondents preferred volunteering over donating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Research / Affinity Diagram Visual -->
+                <div class="cs-showcase-card">
+                    <img src="imgs/nwf-process.png" alt="Survey affinity mapping and wireframes">
+                </div>
+            </div>
+        </section>
+
+        <!-- DESIGN: DONATION PAGE -->
+        <section class="cs-row">
+            <div class="cs-label-col">
+                <span class="cs-eyebrow">Design</span>
+                <h2>Donation Page</h2>
+            </div>
+            <div class="cs-content-col">
+                <p>
+                    To reduce friction during checkout, we redesigned the donation flow into a
+                    cleaner, step-by-step interface with clear gift tiers, simplified form fields,
+                    and supportive imagery that reinforces NWF's mission.
+                </p>
+
+                <div class="cs-showcase-card">
+                    <img src="imgs/nwf-donation-page.png" alt="Before and after comparison of NWF donation page">
+                </div>
+            </div>
+        </section>
+
+        <!-- DESIGN: DONATION TRANSPARENCY -->
+        <section class="cs-row">
+            <div class="cs-label-col">
+                <span class="cs-eyebrow">Design</span>
+                <h2>Donation<br>Transparency</h2>
+            </div>
+            <div class="cs-content-col">
+                <p>
+                    To build donor trust, we surfaced clear financial allocation metrics directly
+                    on the page—highlighting that 87¢ of every dollar goes straight to wildlife
+                    and education programs alongside concrete conservation stories.
+                </p>
+
+                <div class="cs-showcase-card">
+                    <img src="imgs/nwf-transparency.png" alt="NWF Donation Transparency section showing 87 cents impact metric">
+                </div>
+            </div>
+        </section>
+
+        <!-- TAKEAWAYS -->
+        <section class="cs-row">
+            <div class="cs-label-col">
+                <h2>Takeaways</h2>
+            </div>
+            <div class="cs-content-col">
+                <p>
+                    This project taught me that a successful donation experience goes beyond
+                    making the process visually appealing or easy to complete. It requires
+                    building trust and helping users feel confident about where their
+                    contributions are going. Through our redesign, I learned how transparency
+                    and accessibility can influence the way people engage with an organization.
+                    By simplifying the donation process through an overlay and making the
+                    allocation of funds more visible, we aimed to reduce friction and help users
+                    make more informed decisions.
+                </p>
+                <p>
+                    Ultimately, I learned that good design should not simply guide users toward
+                    an action, but also give them the information and confidence to understand
+                    why that action matters.
+                </p>
+            </div>
+        </section>
+
+        <!-- NEXT PROJECT NAVIGATION -->
+        <nav class="cs-next-project" aria-label="Next Case Study">
+            <a href="tritontune.html" class="cs-next-link">
+                <span class="cs-next-label">Next ›</span>
+                <span class="cs-next-title">TritonTune</span>
+            </a>
+        </nav>
+
+    </main>
+
+    <!-- FOOTER -->
+    <div id="footer-container"></div>
+
+</body>
+
+</html>

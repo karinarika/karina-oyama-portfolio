@@ -1,0 +1,90 @@
+/* =====================================
+   CONTACT SECTION
+===================================== */
+:root {
+    --page-padding: 6%;
+    --section-gap: 55px;
+    --card-radius: 18px;
+    --accent: #2dd4bf;
+    --background: #131416;
+    --text-primary: #f0efed;
+    --text-secondary: #b8b5b2;
+}
+
+.contact-section {
+    width: 100%;
+    padding: 50px var(--page-padding);
+    background: var(--background);
+}
+
+.contact-card {
+    width: 100%;
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 45px;
+
+    background: #000000;
+    border: 1px solid rgba(240, 239, 237, 0.08);
+    border-radius: 30px;
+}
+
+.contact-card h2 {
+    color: #f0efed;
+    font-size: clamp(36px, 4vw, 64px);
+    font-weight: 700;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.contact-card p {
+    color: #b9c2b9;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 42px;
+}
+
+/* CONTACT BUTTON */
+
+.contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    padding: 20px 36px;
+
+    background: #f0efed;
+    color: #171717;
+
+    border-radius: 50px;
+    text-decoration: none;
+
+    font-size: 18px;
+    font-weight: 500;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.contact-button span {
+    display: inline-block;
+    font-size: 24px;
+    transition: transform 0.3s ease;
+}
+
+.contact-button:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+.contact-button:hover span {
+    transform: translateX(5px);
+}
+
+

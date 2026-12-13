@@ -1,0 +1,124 @@
+/* =====================================
+   NAVIGATION (DEFAULT / HOMEPAGE)
+===================================== */
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px var(--page-padding, 48px); /* Changed from 28px to 16px */
+    box-sizing: border-box;
+    background: var(--soft-ivory);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.logo,
+.nav-links,
+.nav-links span,
+.nav-links a {
+    pointer-events: auto;
+}
+
+.logo {
+    color: var(--deep-plum);
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.nav-links span,
+.nav-links a {
+    color: var(--deep-plum);
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-links span:hover,
+.nav-links a:hover {
+    color: var(--coral-pink);
+}
+
+/* =====================================
+   LIGHT THEME NAVBAR (WORKS & ABOUT)
+===================================== */
+
+body.works-page .navbar,
+body.about-page .navbar {
+    background-color: var(--soft-ivory);
+    pointer-events: auto;
+}
+
+body.works-page .logo,
+body.works-page .nav-links span,
+body.works-page .nav-links a,
+body.about-page .logo,
+body.about-page .nav-links span,
+body.about-page .nav-links a {
+    color: var(--deep-plum);
+}
+
+body.works-page .nav-links span:hover,
+body.works-page .nav-links a:hover,
+body.about-page .nav-links span:hover,
+body.about-page .nav-links a:hover {
+    color: var(--coral-pink);
+}
+
+/* =====================================
+   MOBILE NAVIGATION
+===================================== */
+
+@media (max-width: 700px) {
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+/* =====================================
+   LIGHT THEME NAVBAR (WORKS, ABOUT & CASE STUDIES)
+===================================== */
+
+body.works-page .navbar,
+body.about-page .navbar,
+body.case-study-page .navbar {
+    background-color: var(--soft-ivory);
+    pointer-events: auto;
+}
+
+body.works-page .logo,
+body.works-page .nav-links span,
+body.works-page .nav-links a,
+body.about-page .logo,
+body.about-page .nav-links span,
+body.about-page .nav-links a,
+body.case-study-page .logo,
+body.case-study-page .nav-links span,
+body.case-study-page .nav-links a {
+    color: var(--deep-plum);
+}
+
+body.works-page .nav-links span:hover,
+body.works-page .nav-links a:hover,
+body.about-page .nav-links span:hover,
+body.about-page .nav-links a:hover,
+body.case-study-page .nav-links span:hover,
+body.case-study-page .nav-links a:hover {
+    color: var(--coral-pink);
+}

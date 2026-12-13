@@ -1,0 +1,212 @@
+/* =====================================
+   ABOUT PAGE BASE
+===================================== */
+:root {
+    --soft-ivory: #F8F7F5;
+    --mist-lavender: #E8DDEB;
+    --dusty-blush: #EED0CE;
+    --champagne: #E9C69F;
+
+    --muted-mauve: #B9A6BC;
+    --deep-plum: #29252D;
+    --coral-pink: #E58B85;
+
+    --text-primary: var(--deep-plum);
+    --text-secondary: #655D65;
+    --text-accent: var(--coral-pink);
+
+    --background: var(--soft-ivory);
+    --accent: var(--coral-pink);
+
+    --page-padding: 3%;
+}
+
+body.about-page {
+    background-color: var(--soft-ivory);
+    color: var(--deep-plum);
+}
+
+.about-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 150px var(--page-padding) 140px;
+    box-sizing: border-box;
+    background-color: var(--soft-ivory);
+    color: var(--deep-plum);
+}
+
+/* =====================================
+   ABOUT HEADING
+===================================== */
+
+.about-heading {
+    width: 100%;
+    margin-bottom: 85px;
+}
+
+.about-heading h1 {
+    max-width: 1050px;
+    font-size: clamp(34px, 3.6vw, 56px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    color: var(--deep-plum);
+}
+
+.highlight-design {
+    color: var(--coral-pink);
+}
+
+.highlight-tech {
+    color: var(--muted-mauve);
+}
+
+.highlight-behavior {
+    color: var(--champagne);
+}
+
+/* =====================================
+   TWO-COLUMN LAYOUT
+===================================== */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 10%;
+    width: 100%;
+}
+
+/* =====================================
+   LEFT COLUMN: AVATAR & BIO
+===================================== */
+
+.about-bio-column {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.about-avatar {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #6B6B6B;
+}
+
+.about-avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    max-width: 520px;
+}
+
+.about-text p {
+    color: var(--deep-plum);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.75;
+    margin: 0;
+}
+
+/* =====================================
+   RIGHT COLUMN: CORE VALUES
+===================================== */
+
+.about-values-column {
+    display: flex;
+    flex-direction: column;
+    gap: 72px;
+    padding-top: 80px;
+}
+
+.value-item {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.value-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.value-header h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--deep-plum);
+    white-space: nowrap;
+    margin: 0;
+}
+
+.value-line {
+    flex: 1;
+    height: 1px;
+    background-color: rgba(41, 37, 45, 0.35);
+}
+
+.value-item p {
+    color: var(--deep-plum);
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 480px;
+    margin: 0;
+}
+
+/* =====================================
+   ENTRANCE ANIMATION
+===================================== */
+
+.about-heading {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.about-heading.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =====================================
+   TABLET & MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 64px;
+    }
+
+    .about-values-column {
+        padding-top: 0;
+        gap: 48px;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-section {
+        padding: 120px 1.75rem 90px;
+    }
+
+    .about-heading {
+        margin-bottom: 50px;
+    }
+
+    .about-avatar {
+        width: 190px;
+        height: 190px;
+    }
+}
